@@ -1,0 +1,5 @@
+# Локальные настройки Codex, субагенты и навыки
+/.codex/
+/.agents/
+/AGENTS.md
+/skills-lock.json

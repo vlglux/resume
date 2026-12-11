@@ -510,7 +510,7 @@ h3 {
   font-size: 0.78rem;
   font-weight: 800;
 }
-.compact-card h3 {
+.compact-card h4 {
   margin: 0 0 8px;
   font-size: 1.3rem;
 }
@@ -524,8 +524,14 @@ h3 {
   color: var(--muted);
   font-size: 0.86rem;
 }
-.compact-card ul {
+.compact-card ul,
+.compact-card .compact-description {
   font-size: 0.89rem;
+}
+.compact-card .compact-description {
+  margin: 0;
+  color: #405069;
+  font-weight: 400;
 }
 .seo-tools {
   margin-top: 42px;
@@ -534,12 +540,7 @@ h3 {
 }
 .seo-tools h3 {
   margin: 0 0 8px;
-  font-size: 1.05rem;
-}
-.seo-tools p {
-  margin: 6px 0;
-  color: var(--muted);
-  font-size: 0.94rem;
+  font-size: 1.35rem;
 }
 .education-card p {
   margin: 5px 0 16px;
