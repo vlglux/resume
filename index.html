@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ru">
+<html lang="ru" data-theme="cyberpunk">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -17,17 +17,17 @@
 
     <header class="site-header">
       <div class="container navigation">
-        <a class="brand" href="#top" aria-label="На главную"
-          >ВГ<span>.</span></a
-        >
+        <a class="brand" href="#top" aria-label="На главную">ВГ<span>.</span></a>
         <button
           class="menu-toggle"
           type="button"
           aria-expanded="false"
           aria-controls="site-menu"
         >
-          <span class="visually-hidden">Открыть меню</span><span></span
-          ><span></span><span></span>
+          <span class="visually-hidden">Открыть меню</span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
         </button>
         <nav id="site-menu" class="site-nav" aria-label="Основная навигация">
           <a href="#about">Обо мне</a>
@@ -42,69 +42,62 @@
     <div class="menu-backdrop" aria-hidden="true"></div>
 
     <main id="main-content">
-      <section class="hero section" id="top" aria-labelledby="hero-title">
+      <section class="hero section is-current" id="top" aria-labelledby="hero-title">
         <div class="container hero-grid">
-          <div class="hero-content reveal">
-            <p class="eyebrow">Frontend-разработчик</p>
-            <h1 id="hero-title">Глушич<br />Владимир Олегович</h1>
-            <p class="hero-lead">Создаю коммерческие сайты веб-приложения</p>
+          <div class="hero-content">
+            <p class="hero-role">Frontend-разработчик</p>
+            <h1 id="hero-title">Глушич Владимир Олегович</h1>
+            <p class="hero-lead">Создаю коммерческие сайты и веб-приложения</p>
             <div class="hero-actions">
-              <a class="button button-primary" href="#contacts"
-                >Связаться со мной <span aria-hidden="true">→</span></a
-              >
+              <a class="button button-primary" href="#contacts">Связаться со мной <span aria-hidden="true">→</span></a>
               <a
                 class="button button-secondary"
                 href="files/resume.pdf"
                 download
-                >Скачать резюме PDF <span aria-hidden="true">↓</span></a
               >
+                Скачать резюме PDF <span aria-hidden="true">↓</span>
+              </a>
             </div>
             <ul class="hero-facts" aria-label="Краткая информация">
               <li>Удалённая работа</li>
               <li>Готов к командировкам</li>
               <li>Россия</li>
             </ul>
-            <div class="quick-links" aria-label="Основные контакты">
+            <div class="quick-links" role="group" aria-label="Основные контакты">
               <a href="mailto:gluguxweb@gmail.com">Email</a>
               <a
                 href="https://t.me/olegovichvl"
                 target="_blank"
                 rel="noopener noreferrer"
-                >Telegram</a
               >
+                Telegram
+              </a>
               <a
                 href="https://github.com/vlglux"
                 target="_blank"
                 rel="noopener noreferrer"
-                >GitHub</a
               >
+                GitHub
+              </a>
             </div>
           </div>
-          <figure class="portrait reveal">
+          <figure class="portrait">
             <img
               src="images/photo.jpg"
               alt="Глушич Владимир Олегович"
-              width="700"
-              height="875"
+              width="852"
+              height="852"
             />
-            <figcaption>
-              Frontend-разработка<br /><span>и веб-проекты</span>
-            </figcaption>
           </figure>
         </div>
       </section>
 
-      <section
-        class="section section-tint"
-        id="about"
-        aria-labelledby="about-title"
-      >
-        <div class="container two-column">
-          <div class="section-heading reveal">
-            <p class="eyebrow">01 / Профиль</p>
+      <div class="container resume-body">
+        <section class="section" id="about" aria-labelledby="about-title">
+          <header class="section-heading">
             <h2 id="about-title">Обо мне</h2>
-          </div>
-          <div class="prose reveal">
+          </header>
+          <div class="prose">
             <p class="lead-text">
               Frontend-разработчик с практическим опытом создания коммерческих
               сайтов, веб-приложений и интеграционных решений.
@@ -119,7 +112,7 @@
             <dl class="profile-details">
               <div>
                 <dt>Дата рождения</dt>
-                <dd>26 марта 2001</dd>
+                <dd><time datetime="2001-03-26">26 марта 2001</time></dd>
               </div>
               <div>
                 <dt>Город</dt>
@@ -143,17 +136,14 @@
               </div>
             </dl>
           </div>
-        </div>
-      </section>
+        </section>
 
-      <section class="section" id="skills" aria-labelledby="skills-title">
-        <div class="container">
-          <div class="section-heading reveal">
-            <p class="eyebrow">02 / Компетенции</p>
+        <section class="section" id="skills" aria-labelledby="skills-title">
+          <header class="section-heading">
             <h2 id="skills-title">Технические навыки</h2>
-          </div>
+          </header>
           <div class="skills-grid">
-            <article class="skill-card reveal">
+            <article class="skill-card">
               <h3>Frontend-разработка</h3>
               <p>
                 JavaScript (ES6+) · HTML · CSS · SCSS / Sass · Flexbox · CSS
@@ -162,7 +152,7 @@
                 JavaScript · Web Storage API · TypeScript
               </p>
             </article>
-            <article class="skill-card reveal">
+            <article class="skill-card">
               <h3>Backend-разработка и интеграции</h3>
               <p>
                 Node.js · Express.js · REST API · HTTP · JSON · Fetch API ·
@@ -170,14 +160,14 @@
                 Webhooks · Telegram Bot API · интеграция сторонних API
               </p>
             </article>
-            <article class="skill-card reveal">
+            <article class="skill-card">
               <h3>Инструменты разработки</h3>
               <p>
                 Git · GitHub · Docker · Docker Compose · npm · Vite · ESLint ·
                 Prettier · Adminer · VS Code · Browser DevTools · OpenAI Codex
               </p>
             </article>
-            <article class="skill-card reveal">
+            <article class="skill-card">
               <h3>Дополнительные компетенции</h3>
               <p>
                 Основы алгоритмов и структур данных · SEO - оптимизация ·
@@ -186,26 +176,31 @@
               </p>
             </article>
           </div>
-        </div>
-      </section>
+        </section>
 
-      <section
-        class="section section-tint"
-        id="experience"
-        aria-labelledby="experience-title"
-      >
-        <div class="container">
-          <div class="section-heading reveal">
-            <p class="eyebrow">03 / Карьера</p>
+        <section class="section" id="experience" aria-labelledby="experience-title">
+          <header class="section-heading">
             <h2 id="experience-title">Опыт работы</h2>
-          </div>
+          </header>
           <div class="timeline">
-            <article class="timeline-item reveal">
-              <div class="timeline-date">Август 2026 — настоящее время</div>
+            <article class="timeline-item">
+              <div class="timeline-date">
+                <time datetime="2026-08">Август 2026</time> — настоящее время
+              </div>
               <div class="timeline-content">
-                <p class="item-kicker">Ресторан, Краснодар</p>
-                <h3>Веб-разработчик <span>· The Pech</span></h3>
-                <ul>
+                <header class="timeline-heading">
+                  <p class="item-kicker">Ресторан, Краснодар</p>
+                  <h3>Веб-разработчик <span>· The Pech</span></h3>
+                  <button
+                    class="timeline-toggle"
+                    type="button"
+                    aria-label="Задачи — The Pech"
+                    aria-controls="tasks-the-pech"
+                    aria-expanded="true"
+                    hidden
+                  ></button>
+                </header>
+                <ul id="tasks-the-pech">
                   <li>
                     Доработка и техническое сопровождение сайта доставки еды на
                     Tilda, реализация кастомного функционала на JavaScript и
@@ -230,12 +225,24 @@
                 </ul>
               </div>
             </article>
-            <article class="timeline-item reveal">
-              <div class="timeline-date">Июнь 2025 — июль 2026</div>
+            <article class="timeline-item">
+              <div class="timeline-date">
+                <time datetime="2025-06">Июнь 2025</time> — <time datetime="2026-07">июль 2026</time>
+              </div>
               <div class="timeline-content">
-                <p class="item-kicker">Бизнес-клуб, Санкт-Петербург</p>
-                <h3>SEO-специалист <span>· BIZPEOPLE FAMILY</span></h3>
-                <ul>
+                <header class="timeline-heading">
+                  <p class="item-kicker">Бизнес-клуб, Санкт-Петербург</p>
+                  <h3>SEO-специалист <span>· BIZPEOPLE FAMILY</span></h3>
+                  <button
+                    class="timeline-toggle"
+                    type="button"
+                    aria-label="Задачи — BIZPEOPLE FAMILY"
+                    aria-controls="tasks-bizpeople"
+                    aria-expanded="true"
+                    hidden
+                  ></button>
+                </header>
+                <ul id="tasks-bizpeople">
                   <li>
                     Техническая доработка сайта на Tilda: исправление ошибок
                     вёрстки и JavaScript, унификация шапки и подвала, настройка
@@ -269,12 +276,24 @@
                 </ul>
               </div>
             </article>
-            <article class="timeline-item reveal">
-              <div class="timeline-date">Июнь 2024 — октябрь 2025</div>
+            <article class="timeline-item">
+              <div class="timeline-date">
+                <time datetime="2024-06">Июнь 2024</time> — <time datetime="2025-10">октябрь 2025</time>
+              </div>
               <div class="timeline-content">
-                <p class="item-kicker">Сеть бильярдных клубов, Краснодар</p>
-                <h3>маркетолог / специалист по веб-проекту <span>· БК «Чемпион»</span></h3>
-                <ul>
+                <header class="timeline-heading">
+                  <p class="item-kicker">Сеть бильярдных клубов, Краснодар</p>
+                  <h3>маркетолог / специалист по веб-проекту <span>· БК «Чемпион»</span></h3>
+                  <button
+                    class="timeline-toggle"
+                    type="button"
+                    aria-label="Задачи — БК «Чемпион»"
+                    aria-controls="tasks-champion"
+                    aria-expanded="true"
+                    hidden
+                  ></button>
+                </header>
+                <ul id="tasks-champion">
                   <li>Разработка сайта компании на WordPress + Elementor.</li>
                   <li>
                     Администрирование, поддержка и доработка сайта и
@@ -290,12 +309,24 @@
                 </ul>
               </div>
             </article>
-            <article class="timeline-item reveal">
-              <div class="timeline-date">Февраль 2023 — апрель 2024</div>
+            <article class="timeline-item">
+              <div class="timeline-date">
+                <time datetime="2023-02">Февраль 2023</time> — <time datetime="2024-04">апрель 2024</time>
+              </div>
               <div class="timeline-content">
-                <p class="item-kicker">Недвижимость</p>
-                <h3>маркетолог <span>· SDS Group</span></h3>
-                <ul>
+                <header class="timeline-heading">
+                  <p class="item-kicker">Недвижимость</p>
+                  <h3>маркетолог <span>· SDS Group</span></h3>
+                  <button
+                    class="timeline-toggle"
+                    type="button"
+                    aria-label="Задачи — SDS Group"
+                    aria-controls="tasks-sds"
+                    aria-expanded="true"
+                    hidden
+                  ></button>
+                </header>
+                <ul id="tasks-sds">
                   <li>
                     Размещение и ведение объявлений на Avito, ЦИАН, Домклик и
                     Яндекс Недвижимости.
@@ -314,12 +345,11 @@
           </div>
 
           <section class="seo-tools" id="seo" aria-labelledby="seo-title">
-            <div class="reveal">
-              <p class="eyebrow">04 / Дополнительный опыт</p>
+            <div>
               <h3 id="seo-title">Проектный опыт в SEO</h3>
             </div>
             <div class="seo-grid">
-              <article class="compact-card reveal">
+              <article class="compact-card">
                 <p>Сентябрь 2026</p>
                 <h4>Sin Murena</h4>
                 <strong>SEO-специалист</strong>
@@ -330,7 +360,7 @@
                   метатегами, настроил поисковые сниппеты страниц.
                 </p>
               </article>
-              <article class="compact-card reveal">
+              <article class="compact-card">
                 <p>Февраль — март 2026</p>
                 <h4>Школа английского языка «Лангуаге»</h4>
                 <strong>SEO-специалист</strong>
@@ -341,7 +371,7 @@
                   собрал семантическое ядро и подготовил рекомендации.
                 </p>
               </article>
-              <article class="compact-card reveal">
+              <article class="compact-card">
                 <p>Январь — февраль 2026</p>
                 <h4>Design Lab</h4>
                 <strong>SEO-специалист</strong>
@@ -356,7 +386,7 @@
           </section>
 
           <section
-            class="commercial-projects reveal"
+            class="commercial-projects"
             id="commercial-projects"
             aria-labelledby="commercial-projects-title"
           >
@@ -397,78 +427,72 @@
               </li>
             </ul>
           </section>
-        </div>
-      </section>
+        </section>
 
-      <section class="section" id="projects" aria-labelledby="projects-title">
-        <div class="container">
-          <div class="section-heading reveal">
-            <p class="eyebrow">05 / Практика</p>
+        <section class="section" id="projects" aria-labelledby="projects-title">
+          <header class="section-heading">
             <h2 id="projects-title">Собственный проект</h2>
-          </div>
-          <article class="featured-project reveal">
-            <div class="project-number">01</div>
-            <div>
-              <p class="item-kicker">
-                Собственный проект · Роль: разработчик · HTML, CSS, Vanilla JavaScript
-              </p>
-              <h3>Word Swipe</h3>
-              <p class="project-description">
-                Веб-приложение для изучения английской лексики по интерактивным
-                карточкам. Позволяет создавать собственные колоды слов, изучать
-                карточки и распределять слова по уровню знания.
-              </p>
-              <ul class="features">
-                <li>Создание пользовательских колод и карточек.</li>
-                <li>Модульная архитектура с использованием ES Modules.</li>
-                <li>Поддержка мышиных и сенсорных событий.</li>
-                <li>Повторение сложных слов.</li>
-                <li>
-                  Сохранение состояния приложения и пользовательских данных в
-                  localStorage.
-                </li>
-                <li>Интерактивный переворот карточек.</li>
-                <li>Свайпы для распределения слов по уровню знания.</li>
-                <li>Мобильное взаимодействие.</li>
-                <li>Добавление отдельных слов и списков в избранное.</li>
-                <li>Адаптивная мобильная версия.</li>
-              </ul>
-              <p class="project-note">
-                Опубликован на GitHub Pages и используется автором и другими
-                пользователями.
-              </p>
-              <div class="word-swipe-links">
-                <a
-                  href="https://github.com/vlglux/word-swiper"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >Репозиторий GitHub ↗</a
-                ><a
-                  href="https://vlglux.github.io/word-swiper/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >Открыть приложение ↗</a
-                >
-              </div>
+          </header>
+          <article class="featured-project">
+            <p class="item-kicker">
+              Собственный проект · Роль: разработчик · HTML, CSS, Vanilla JavaScript
+            </p>
+            <h3>Word Swipe</h3>
+            <p class="project-description">
+              Веб-приложение для изучения английской лексики по интерактивным
+              карточкам. Позволяет создавать собственные колоды слов, изучать
+              карточки и распределять слова по уровню знания.
+            </p>
+            <ul class="features">
+              <li>Создание пользовательских колод и карточек.</li>
+              <li>Модульная архитектура с использованием ES Modules.</li>
+              <li>Поддержка мышиных и сенсорных событий.</li>
+              <li>Повторение сложных слов.</li>
+              <li>
+                Сохранение состояния приложения и пользовательских данных в
+                localStorage.
+              </li>
+              <li>Интерактивный переворот карточек.</li>
+              <li>Свайпы для распределения слов по уровню знания.</li>
+              <li>Мобильное взаимодействие.</li>
+              <li>Добавление отдельных слов и списков в избранное.</li>
+              <li>Адаптивная мобильная версия.</li>
+            </ul>
+            <p class="project-note">
+              Опубликован на GitHub Pages и используется автором и другими
+              пользователями.
+            </p>
+            <div class="word-swipe-links">
+              <a
+                href="https://github.com/vlglux/word-swiper"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Репозиторий GitHub ↗
+              </a>
+              <a
+                href="https://vlglux.github.io/word-swiper/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Открыть приложение ↗
+              </a>
             </div>
           </article>
-        </div>
-      </section>
+        </section>
 
-      <section class="section" id="education" aria-labelledby="education-title">
-        <div class="container">
-          <div class="section-heading reveal">
-            <p class="eyebrow">06 / База</p>
+        <section class="section" id="education" aria-labelledby="education-title">
+          <header class="section-heading">
             <h2 id="education-title">Образование и языки</h2>
-          </div>
+          </header>
           <div class="education-grid">
-            <article class="education-card reveal">
+            <article class="education-card">
               <p class="item-kicker">Высшее образование</p>
               <h3>Донецкий национальный технический университет</h3>
               <p>Бакалавриат · Бизнес-информатика</p>
               <strong>2022 · диплом с отличием</strong>
             </article>
-            <article class="education-card reveal">
+            <article class="education-card">
               <p class="item-kicker">Дополнительное образование</p>
               <h3>Богдан Стащук</h3>
               <p>JavaScript Bootcamp</p>
@@ -477,7 +501,7 @@
               <h3>Айтилогия</h3>
               <p>Курс «Frontend Старт», завершённый интенсив по Angular.</p>
             </article>
-            <article class="education-card reveal">
+            <article class="education-card">
               <p class="item-kicker">Языки</p>
               <h3>Русский</h3>
               <p>Родной</p>
@@ -485,36 +509,42 @@
               <p>B1, продолжаю обучение</p>
             </article>
           </div>
-        </div>
-      </section>
+        </section>
+      </div>
     </main>
 
-    <footer class="footer" id="contacts" aria-labelledby="contacts-title">
-      <div class="container footer-grid">
+    <footer class="container footer" id="contacts" aria-labelledby="contacts-title">
+      <div class="footer-grid">
         <div>
-          <p class="eyebrow">07 / На связи</p>
           <h2 id="contacts-title">Обсудим<br />детали?</h2>
           <p>Предпочтительный способ связи — Telegram.</p>
         </div>
         <address class="contact-list">
-          <a href="tel:+79180813073"><span>Телефон</span>+7 918 081-30-73</a
-          ><a href="mailto:gluguxweb@gmail.com"
-            ><span>Email</span>gluguxweb@gmail.com</a
-          ><a
+          <a href="tel:+79180813073">
+            <span>Телефон</span>+7 918 081-30-73
+          </a>
+          <a href="mailto:gluguxweb@gmail.com">
+            <span>Email</span>gluguxweb@gmail.com
+          </a>
+          <a
             href="https://t.me/olegovichvl"
             target="_blank"
             rel="noopener noreferrer"
-            ><span>Telegram</span>@olegovichvl</a
-          ><a
+          >
+            <span>Telegram</span>@olegovichvl
+          </a>
+          <a
             href="https://github.com/vlglux"
             target="_blank"
             rel="noopener noreferrer"
-            ><span>GitHub</span>github.com/vlglux</a
           >
+            <span>GitHub</span>github.com/vlglux
+          </a>
         </address>
       </div>
-      <div class="container footer-bottom">
-        <span>© 2026 Глушич Владимир Олегович</span><a href="#top">Наверх ↑</a>
+      <div class="footer-bottom">
+        <span>© 2026 Глушич Владимир Олегович</span>
+        <a href="#top">Наверх ↑</a>
       </div>
     </footer>
   </body>
